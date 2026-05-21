@@ -1,0 +1,4 @@
+pluginManager.apply("fabric-loom")
+pluginManager.apply("maven-publish")
+
+RootProject.name = "Kitsu"

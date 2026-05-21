@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "kitsu",
+  "version": "${version}",
+  "name": "Kitsu",
+  "description": "A Minecraft mod built to make the game harder in every way.",
+  "authors": [
+    "Kitsu Team"
+  ],
+  "contact": {
+    "homepage": "https://github.com/karakulakdede32-ui/Kitsu",
+    "sources": "https://github.com/karakulakdede32-ui/Kitsu"
+  },
+  "license": "MIT",
+  "icon": "assets/kitsu/icon.png",
+  "environment": "*",
+  "entrypoints": [
+    "main": "com.kitsu.KitsuMod"
+  ],
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "${minecraft_version}",
+    "java": ">=17"
+  },
+  "suggests": {
+    "modmenu": "^4.0.0"
+  }
+}
