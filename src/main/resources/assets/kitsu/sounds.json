@@ -1,0 +1,7 @@
+{
+  "entity.kitsu.test": {
+    "sounds": [
+      "kitsu:test_sound"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "modmenu": {
+    "badges": ["game-alteration"],
+    "links": {
+      "modmenu.discord": "https://discord.gg/example",
+      "modmenu.issue_tracker": "https://github.com/karakulakdede32-ui/Kitsu/issues"
+    }
+  }
+}
